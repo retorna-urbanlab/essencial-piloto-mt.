@@ -1,0 +1,1 @@
+Extraia todos os arquivos na mesma pasta e publique em HTTPS. Abra index.html no navegador do celular e utilize Instalar aplicativo ou Adicionar à tela inicial. O modo offline fica disponível após o primeiro carregamento e instalação do service worker.

@@ -1,0 +1,1 @@
+{"name": "RETORNA ESSENCIAL", "short_name": "ESSENCIAL", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f7f6ee", "theme_color": "#396c39", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}], "orientation": "portrait"}
